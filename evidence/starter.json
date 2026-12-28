@@ -1,0 +1,6230 @@
+{
+  "checks": [
+    {
+      "actual": [
+        false,
+        false
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "frame": 90,
+      "id": "R5.pause",
+      "ok": false,
+      "step": 3
+    },
+    {
+      "actual": 91,
+      "expected": 1,
+      "frame": 91,
+      "id": "R5.resume",
+      "ok": false,
+      "step": 5
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.twice",
+      "ok": true,
+      "step": 6
+    },
+    {
+      "actual": 133,
+      "expected": 133,
+      "frame": 0,
+      "id": "R5.single",
+      "ok": true,
+      "step": 7
+    },
+    {
+      "actual": 0,
+      "expected": 2,
+      "frame": 0,
+      "id": "R2.boundary",
+      "ok": false,
+      "step": 7
+    },
+    {
+      "actual": 0,
+      "expected": 1,
+      "frame": 0,
+      "id": "R1.once",
+      "ok": false,
+      "step": 9
+    },
+    {
+      "actual": [
+        0,
+        "play",
+        0
+      ],
+      "expected": [
+        2,
+        "play",
+        0
+      ],
+      "frame": 0,
+      "id": "R1.lock",
+      "ok": false,
+      "step": 13
+    },
+    {
+      "actual": 3,
+      "expected": 2,
+      "frame": 30,
+      "id": "R1.beam",
+      "ok": false,
+      "step": 15
+    },
+    {
+      "actual": "play",
+      "expected": "lost",
+      "frame": 1200,
+      "id": "R5.loss",
+      "ok": false,
+      "step": 17
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 1230,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          133,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 1200,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 1230,
+      "id": "R5.freeze",
+      "ok": false,
+      "step": 19
+    },
+    {
+      "actual": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "expected": {
+        "absorbed": 0,
+        "aim": 0,
+        "angle": 0,
+        "beam": [],
+        "bullets": [],
+        "elapsed": 0,
+        "events": [],
+        "fires": [],
+        "flash": 0,
+        "frame": 0,
+        "gather": 0,
+        "graze": 0,
+        "heat": 0,
+        "hp": 3,
+        "inv": 0,
+        "lit": [],
+        "mode": "ranked",
+        "night": false,
+        "note": "",
+        "paused": false,
+        "phase": "play",
+        "player": [
+          128,
+          274
+        ],
+        "resolved": [],
+        "score": 0,
+        "shelter": 0,
+        "shield": false,
+        "site": 0,
+        "stage": 0,
+        "temp": 12,
+        "wave": 0,
+        "wind": 1,
+        "wood": 1
+      },
+      "frame": 0,
+      "id": "R5.reset",
+      "ok": true,
+      "step": 20
+    },
+    {
+      "actual": "play",
+      "expected": "won",
+      "frame": 0,
+      "id": "R1.win",
+      "ok": false,
+      "step": 27
+    },
+    {
+      "actual": [
+        false,
+        0
+      ],
+      "expected": [
+        true,
+        0
+      ],
+      "frame": 150,
+      "id": "R5.lock",
+      "ok": false,
+      "step": 28
+    },
+    {
+      "actual": [
+        false,
+        0
+      ],
+      "expected": [
+        true,
+        0
+      ],
+      "frame": 150,
+      "id": "R3.base",
+      "ok": false,
+      "step": 28
+    },
+    {
+      "actual": [
+        0,
+        false,
+        "play"
+      ],
+      "expected": [
+        0,
+        true,
+        "won"
+      ],
+      "frame": 0,
+      "id": "R3.risk",
+      "ok": false,
+      "step": 37
+    },
+    {
+      "actual": [
+        "play",
+        true
+      ],
+      "expected": [
+        "won",
+        true
+      ],
+      "frame": 600,
+      "id": "R3.timed",
+      "ok": false,
+      "step": 1242
+    },
+    {
+      "actual": [
+        -1,
+        "play"
+      ],
+      "expected": [
+        -1,
+        "won"
+      ],
+      "frame": 170,
+      "id": "R4.replay",
+      "ok": false,
+      "step": 1245
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "frame": 170,
+      "id": "R4.change",
+      "ok": true,
+      "step": 1245
+    },
+    {
+      "actual": -1,
+      "expected": 0,
+      "frame": 170,
+      "id": "R4.inspect",
+      "ok": false,
+      "step": 1246
+    }
+  ],
+  "edge": [],
+  "failure": [
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wait",
+      1200
+    ]
+  ],
+  "firstDifference": -1,
+  "firstMutation": 0,
+  "inputs": [
+    [
+      "pause",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      90
+    ],
+    [
+      "pause",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "ranked",
+      2
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "fire",
+      2
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "up",
+      20
+    ],
+    [
+      "right",
+      145
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wait",
+      30
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "wait",
+      1200
+    ],
+    [
+      "wait",
+      30
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "retry",
+      1
+    ],
+    [
+      "up",
+      20
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "right",
+      145
+    ],
+    [
+      "wait",
+      150
+    ],
+    [
+      "risk",
+      1
+    ],
+    [
+      "retry",
+      1
+    ],
+    [
+      "up",
+      20
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "right",
+      145
+    ],
+    [
+      "risk",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "up",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "right",
+      1
+    ],
+    [
+      "wait",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "ranked",
+      1
+    ],
+    [
+      "review",
+      1
+    ]
+  ],
+  "mutated": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 20,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 21,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 22,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 23,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 24,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 25,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        64,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 170,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        789,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "replay120": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 20,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · up",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 21,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 22,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 23,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 24,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 25,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 170,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        853,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "replay30": [
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 20,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · up",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 21,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 22,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 23,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 24,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · aim",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 25,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        128,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    },
+    {
+      "absorbed": 0,
+      "aim": 0,
+      "angle": 0,
+      "beam": [],
+      "bullets": [],
+      "elapsed": 0,
+      "events": [],
+      "fires": [],
+      "flash": 0,
+      "frame": 170,
+      "gather": 0,
+      "graze": 0,
+      "heat": 0,
+      "hp": 3,
+      "inv": 0,
+      "lit": [],
+      "mode": "ranked",
+      "night": false,
+      "note": "已收到输入 · fire",
+      "paused": false,
+      "phase": "play",
+      "player": [
+        853,
+        274
+      ],
+      "resolved": [],
+      "score": 0,
+      "shelter": 0,
+      "shield": false,
+      "site": 0,
+      "stage": 0,
+      "temp": 12,
+      "wave": 0,
+      "wind": 1,
+      "wood": 1
+    }
+  ],
+  "success": [
+    [
+      "up",
+      20
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "aim",
+      1
+    ],
+    [
+      "fire",
+      1
+    ],
+    [
+      "right",
+      145
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+﻿需求编号,操作与达标条件,实测用例,证据,分数
+R1,R1 目标与操作。用方向键避开首组光束，瞄准三个信标依次开火后进入出口。另做反例：只命中两个信标就进出口。通过条件为出口保持关闭直到第三个不同信标被激活；同一信标连击不累加。保留成功及失败两条输入序列。,"通过 R1.once, R1.lock, R1.beam, R1.win",evidence/reference.json + evidence/win.png,1
+R2,R2 核心判定。弹体中心距 4、5、6，碰撞半径之和为 5，接触也算命中，结果为两次。,通过 R2.boundary,evidence/reference.json + evidence/active.png,1
+R3,R3 双线挑战。先达成基础目标，另一种目标的通关标记仍为否；换目标后重试只更新当前成绩。逐项核验前后状态和界面显示。,"通过 R3.base, R3.risk, R3.timed",evidence/reference.json + evidence/review.png,1
+R4,R4 确定性回放。同一份输入在两种渲染帧率下重放，规则字段、关键事件顺序和胜负一致。人为改掉一步，报告应指向首个变化的步骤。附两轮输入日志、状态摘要、逐步差异和失败回放。,"通过 R4.replay, R4.change, R4.inspect",evidence/reference.json + evidence/difference.json,1
+R5,R5 完整流程。开局后暂停并继续，暂停期间不得推进局面。分别触发成功与失败，结束后不再计分。两次重开后初始资源、进度、计时一致，输入一次只生效一次。,"通过 R5.pause, R5.resume, R5.twice, R5.single, R5.loss, R5.freeze, R5.reset, R5.lock",evidence/reference.json + evidence/failure.json,1

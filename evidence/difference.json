@@ -1,0 +1,66 @@
+{
+ "zeroBased": true,
+ "firstChangedStep": 0,
+ "firstRenderDifference": -1,
+ "steps": [
+  {
+   "step": 0,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 1,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 2,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 3,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 4,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 5,
+   "differentFields": [],
+   "mutationFields": [
+    "player"
+   ]
+  },
+  {
+   "step": 6,
+   "differentFields": [],
+   "mutationFields": [
+    "angle",
+    "bullets",
+    "events",
+    "frame",
+    "graze",
+    "hp",
+    "note",
+    "phase",
+    "player",
+    "resolved",
+    "score"
+   ]
+  }
+ ]
+}
